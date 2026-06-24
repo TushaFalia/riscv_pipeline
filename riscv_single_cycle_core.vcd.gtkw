@@ -1,0 +1,102 @@
+[*]
+[*] GTKWave Analyzer v3.3.108 (w)1999-2020 BSI
+[*] Wed Jun 26 18:40:33 2024
+[*]
+[dumpfile] "I:\riscv\riscv_single_cycle_core.vcd"
+[dumpfile_mtime] "Wed Jun 26 18:37:27 2024"
+[dumpfile_size] 8194
+[savefile] "I:\riscv\riscv_single_cycle_core.vcd.gtkw"
+[timestart] 0
+[size] 2560 1317
+[pos] -141 -138
+*-6.921906 506 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] riscv_single_cycle_core_tb.
+[treeopen] riscv_single_cycle_core_tb.dut.
+[sst_width] 318
+[signals_width] 400
+[sst_expanded] 1
+[sst_vpaned_height] 403
+@28
+riscv_single_cycle_core_tb.clk
+riscv_single_cycle_core_tb.rst
+@800200
+-pc
+@22
+riscv_single_cycle_core_tb.dut.program_counter.pc[31:0]
+riscv_single_cycle_core_tb.dut.program_counter.pc_nxt[31:0]
+@1000200
+-pc
+@800200
+-IM
+@22
+riscv_single_cycle_core_tb.dut.instruction_memory.address[31:0]
+riscv_single_cycle_core_tb.dut.instruction_memory.readdata[31:0]
+@1000200
+-IM
+@800200
+-ADDER
+@22
+riscv_single_cycle_core_tb.dut.adder1.in1[31:0]
+riscv_single_cycle_core_tb.dut.adder1.in2[31:0]
+riscv_single_cycle_core_tb.dut.adder1.pcplus4[31:0]
+@1000200
+-ADDER
+@200
+-
+@800200
+-SIGN_EXTEND
+@22
+riscv_single_cycle_core_tb.dut.sign_extend.ex_in[31:0]
+riscv_single_cycle_core_tb.dut.sign_extend.immediate_extend[31:0]
+@1000200
+-SIGN_EXTEND
+@200
+-
+@800200
+-REGISTER_FILE
+@22
+riscv_single_cycle_core_tb.dut.register_file.address1[4:0]
+riscv_single_cycle_core_tb.dut.register_file.address2[4:0]
+riscv_single_cycle_core_tb.dut.register_file.address3[4:0]
+riscv_single_cycle_core_tb.dut.register_file.read_data1[31:0]
+riscv_single_cycle_core_tb.dut.register_file.read_data2[31:0]
+riscv_single_cycle_core_tb.dut.register_file.write_data[31:0]
+@28
+riscv_single_cycle_core_tb.dut.register_file.enable_write
+@1000200
+-REGISTER_FILE
+@800200
+-ALU
+@22
+riscv_single_cycle_core_tb.dut.alu.in1[31:0]
+riscv_single_cycle_core_tb.dut.alu.in2[31:0]
+@28
+riscv_single_cycle_core_tb.dut.alu.alucontrol[2:0]
+@22
+riscv_single_cycle_core_tb.dut.alu.alu_out[31:0]
+@1000200
+-ALU
+@800200
+-CONTROL_UNIT
+@28
+riscv_single_cycle_core_tb.dut.control_unit.immsrc[1:0]
+@22
+riscv_single_cycle_core_tb.dut.control_unit.opcode[6:0]
+@28
+riscv_single_cycle_core_tb.dut.control_unit.funct3[2:0]
+riscv_single_cycle_core_tb.dut.control_unit.alucontrol[2:0]
+riscv_single_cycle_core_tb.dut.control_unit.regwrite
+@1000200
+-CONTROL_UNIT
+@800200
+-DATA_MEMORY
+@28
+riscv_single_cycle_core_tb.dut.data_memory.enable_write
+@22
+riscv_single_cycle_core_tb.dut.data_memory.address[31:0]
+riscv_single_cycle_core_tb.dut.data_memory.write_data[31:0]
+riscv_single_cycle_core_tb.dut.data_memory.read_data[31:0]
+@1000200
+-DATA_MEMORY
+[pattern_trace] 1
+[pattern_trace] 0

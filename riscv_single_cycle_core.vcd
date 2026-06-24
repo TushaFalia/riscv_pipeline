@@ -1,0 +1,595 @@
+$date
+	Thu Jun 27 00:37:27 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module riscv_single_cycle_core_tb $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$scope module dut $end
+$var wire 1 ! clk $end
+$var wire 1 " rst $end
+$var wire 1 # resultsrc_to_mux2sel $end
+$var wire 32 $ register_filetoalu [31:0] $end
+$var wire 32 % regfilereaddata2_to_datamemorywritedata [31:0] $end
+$var wire 1 & reg_write $end
+$var wire 32 ' pctoinstruction_memory [31:0] $end
+$var wire 32 ( pcnxttoadder1 [31:0] $end
+$var wire 32 ) mux2out_to_registerfile [31:0] $end
+$var wire 32 * mux1_to_alu [31:0] $end
+$var wire 1 + memwrite_to_datamemoryenablewrite $end
+$var wire 32 , instruction_memorytoregister_file [31:0] $end
+$var wire 2 - immsrc_to_extend [1:0] $end
+$var wire 32 . immediate_extendtoalu [31:0] $end
+$var wire 32 / datamemory_to_mux2in2 [31:0] $end
+$var wire 1 0 alusrc_to_mux1sel $end
+$var wire 3 1 alucontrol [2:0] $end
+$var wire 32 2 alu_outtodatamemory [31:0] $end
+$scope module adder1 $end
+$var wire 32 3 in2 [31:0] $end
+$var wire 32 4 pcplus4 [31:0] $end
+$var wire 32 5 in1 [31:0] $end
+$upscope $end
+$scope module alu $end
+$var wire 1 6 c $end
+$var wire 32 7 in1andin2 [31:0] $end
+$var wire 32 8 in1orin2 [31:0] $end
+$var wire 32 9 not_in2 [31:0] $end
+$var wire 1 : o $end
+$var wire 1 ; z $end
+$var wire 32 < sum [31:0] $end
+$var wire 32 = slt [31:0] $end
+$var wire 1 > n $end
+$var wire 32 ? mux1_out [31:0] $end
+$var wire 32 @ in2 [31:0] $end
+$var wire 32 A in1 [31:0] $end
+$var wire 1 B cout $end
+$var wire 3 C alucontrol [2:0] $end
+$var wire 32 D alu_out [31:0] $end
+$upscope $end
+$scope module control_unit $end
+$var wire 3 E funct3 [2:0] $end
+$var wire 7 F funct7 [6:0] $end
+$var wire 7 G opcode [6:0] $end
+$var wire 1 # resultsrc $end
+$var wire 1 & regwrite $end
+$var wire 1 + memwrite $end
+$var wire 2 H immsrc [1:0] $end
+$var wire 1 I branch $end
+$var wire 1 0 alusrc $end
+$var wire 2 J aluop [1:0] $end
+$var wire 3 K alucontrol [2:0] $end
+$scope module alu_decoder $end
+$var wire 3 L funct3 [2:0] $end
+$var wire 7 M funct7 [6:0] $end
+$var wire 7 N opcode [6:0] $end
+$var wire 2 O concat [1:0] $end
+$var wire 2 P aluop [1:0] $end
+$var wire 3 Q alucontrol [2:0] $end
+$upscope $end
+$scope module main_decoder $end
+$var wire 7 R opcode [6:0] $end
+$var wire 1 # resultsrc $end
+$var wire 1 & regwrite $end
+$var wire 1 + memwrite $end
+$var wire 2 S immsrc [1:0] $end
+$var wire 1 I branch $end
+$var wire 1 0 alusrc $end
+$var wire 2 T aluop [1:0] $end
+$upscope $end
+$upscope $end
+$scope module data_memory $end
+$var wire 32 U address [31:0] $end
+$var wire 1 ! clk $end
+$var wire 1 + enable_write $end
+$var wire 1 " rst $end
+$var wire 32 V write_data [31:0] $end
+$var wire 32 W read_data [31:0] $end
+$upscope $end
+$scope module instruction_memory $end
+$var wire 1 " rst $end
+$var wire 32 X readdata [31:0] $end
+$var wire 32 Y address [31:0] $end
+$upscope $end
+$scope module mux1 $end
+$var wire 1 0 sel $end
+$var wire 32 Z out [31:0] $end
+$var wire 32 [ in2 [31:0] $end
+$var wire 32 \ in1 [31:0] $end
+$upscope $end
+$scope module mux2 $end
+$var wire 32 ] in1 [31:0] $end
+$var wire 32 ^ in2 [31:0] $end
+$var wire 1 # sel $end
+$var wire 32 _ out [31:0] $end
+$upscope $end
+$scope module program_counter $end
+$var wire 1 ! clk $end
+$var wire 32 ` pc_nxt [31:0] $end
+$var wire 1 " rst $end
+$var reg 32 a pc [31:0] $end
+$upscope $end
+$scope module register_file $end
+$var wire 5 b address1 [4:0] $end
+$var wire 5 c address2 [4:0] $end
+$var wire 5 d address3 [4:0] $end
+$var wire 1 ! clk $end
+$var wire 1 & enable_write $end
+$var wire 1 " rst $end
+$var wire 32 e write_data [31:0] $end
+$var wire 32 f read_data2 [31:0] $end
+$var wire 32 g read_data1 [31:0] $end
+$upscope $end
+$scope module sign_extend $end
+$var wire 32 h ex_in [31:0] $end
+$var wire 1 i immsrc $end
+$var wire 32 j immediate_extend [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 j
+0i
+b0 h
+b0 g
+b0 f
+b0 e
+b0 d
+b0 c
+b0 b
+bx a
+bx `
+b0 _
+b0 ^
+b0 ]
+b0 \
+b0 [
+b0 Z
+bx Y
+b0 X
+b0 W
+b0 V
+b0 U
+b0 T
+b0 S
+b0 R
+b0 Q
+b0 P
+b0z O
+b0 N
+bz M
+b0 L
+b0 K
+b0 J
+0I
+b0 H
+b0 G
+bz F
+b0 E
+b0 D
+b0 C
+0B
+b0 A
+b0 @
+b0 ?
+0>
+b0 =
+b0 <
+1;
+0:
+b11111111111111111111111111111111 9
+b0 8
+b0 7
+06
+bx 5
+bx 4
+b100 3
+b0 2
+b0 1
+00
+b0 /
+b0 .
+b0 -
+b0 ,
+0+
+b0 *
+b0 )
+bx (
+bx '
+0&
+b0 %
+b0 $
+0#
+0"
+0!
+$end
+#50
+b100 (
+b100 4
+b100 `
+b0 '
+b0 5
+b0 Y
+b0 a
+1!
+#100
+bx /
+bx W
+bx ^
+b101000 )
+b101000 _
+b101000 e
+0;
+b1000 ?
+b11111111111111111111111111110111 9
+b101000 2
+b101000 D
+b101000 U
+b101000 ]
+10
+1i
+b1000 *
+b1000 @
+b1000 Z
+b101000 <
+b101000 8
+b1000 .
+b1000 [
+b1000 j
+b1z O
+1+
+b1 -
+b1 H
+b1 S
+b1000000 %
+b1000000 V
+b1000000 \
+b1000000 f
+b100000 $
+b100000 A
+b100000 g
+b10 E
+b10 L
+b100011 G
+b100011 N
+b100011 R
+b1000 d
+b110 c
+b1001 b
+b11001001010010000100011 ,
+b11001001010010000100011 X
+b11001001010010000100011 h
+1"
+0!
+#150
+b111000 )
+b111000 _
+b111000 e
+b111000 2
+b111000 D
+b111000 U
+b111000 ]
+b111000 <
+b111000 8
+b101000 %
+b101000 V
+b101000 \
+b101000 f
+b110000 $
+b110000 A
+b110000 g
+b1011 c
+b1100 b
+b101101100010010000100011 ,
+b101101100010010000100011 X
+b101101100010010000100011 h
+bx /
+bx W
+bx ^
+b1000 (
+b1000 4
+b1000 `
+b100 '
+b100 5
+b100 Y
+b100 a
+1!
+#200
+0!
+#250
+16
+1B
+b11111111111111111111111111111100 ?
+b100000 7
+b11 9
+b100000 )
+b100000 _
+b100000 e
+b11100 2
+b11100 D
+b11100 U
+b11100 ]
+b11111111111111111111111111111100 *
+b11111111111111111111111111111100 @
+b11111111111111111111111111111100 Z
+1&
+0i
+b11100 <
+b11111111111111111111111111111100 8
+b11111111111111111111111111111100 .
+b11111111111111111111111111111100 [
+b11111111111111111111111111111100 j
+b0z O
+0+
+1#
+b0 -
+b0 H
+b0 S
+bx %
+bx V
+bx \
+bx f
+b100000 $
+b100000 A
+b100000 g
+b11 G
+b11 N
+b11 R
+b110 d
+b11100 c
+b1001 b
+b11111111110001001010001100000011 ,
+b11111111110001001010001100000011 X
+b11111111110001001010001100000011 h
+b100000 /
+b100000 W
+b100000 ^
+b1100 (
+b1100 4
+b1100 `
+b1000 '
+b1000 5
+b1000 Y
+b1000 a
+1!
+#300
+0!
+#350
+06
+0B
+b1100000 ?
+b1110000 8
+b11111111111111111111111110011111 9
+b10110000 2
+b10110000 D
+b10110000 U
+b10110000 ]
+b1100000 *
+b1100000 @
+b1100000 Z
+00
+b10110000 <
+b1000000 7
+b111 .
+b111 [
+b111 j
+b1z O
+0#
+b10 J
+b10 P
+b10 T
+b1100000 %
+b1100000 V
+b1100000 \
+b1100000 f
+b1010000 $
+b1010000 A
+b1010000 g
+b110 E
+b110 L
+b110011 G
+b110011 N
+b110011 R
+b100 d
+b111 c
+b101 b
+b11100101110001000110011 ,
+b11100101110001000110011 X
+b11100101110001000110011 h
+b10110000 )
+b10110000 _
+b10110000 e
+bx /
+bx W
+bx ^
+b10000 (
+b10000 4
+b10000 `
+b1100 '
+b1100 5
+b1100 Y
+b1100 a
+1!
+#400
+0!
+#450
+1;
+b10 1
+b10 C
+b10 K
+b10 Q
+b0 )
+b0 _
+b0 e
+b0 2
+b0 D
+b0 U
+b0 ]
+b1010000 <
+b0 ?
+b1010000 8
+b0 7
+b11111111111111111111111111111111 9
+b0 *
+b0 @
+b0 Z
+b1000 .
+b1000 [
+b1000 j
+b0 %
+b0 V
+b0 \
+b0 f
+b111 E
+b111 L
+b1000 c
+b100000101111001000110011 ,
+b100000101111001000110011 X
+b100000101111001000110011 h
+b0 /
+b0 W
+b0 ^
+b10100 (
+b10100 4
+b10100 `
+b10000 '
+b10000 5
+b10000 Y
+b10000 a
+1!
+#500
+0!
+#550
+x:
+x6
+x>
+bx /
+bx W
+bx ^
+x;
+bx )
+bx _
+bx e
+bx 2
+bx D
+bx U
+bx ]
+bx ?
+bx 7
+bx 9
+b0x =
+x&
+x0
+xi
+bx 1
+bx C
+bx K
+bx Q
+bx *
+bx @
+bx Z
+bx <
+xB
+bx 8
+bx .
+bx [
+bx j
+bxz O
+x+
+x#
+xI
+bx -
+bx H
+bx S
+bx J
+bx P
+bx T
+bx %
+bx V
+bx \
+bx f
+bx $
+bx A
+bx g
+bx E
+bx L
+bx G
+bx N
+bx R
+bx d
+bx c
+bx b
+bx ,
+bx X
+bx h
+b11000 (
+b11000 4
+b11000 `
+b10100 '
+b10100 5
+b10100 Y
+b10100 a
+1!
+#600
+0!
+#650
+b11100 (
+b11100 4
+b11100 `
+b11000 '
+b11000 5
+b11000 Y
+b11000 a
+1!
+#700
+0!
+#750
+b100000 (
+b100000 4
+b100000 `
+b11100 '
+b11100 5
+b11100 Y
+b11100 a
+1!
+#800
+0!
+#850
+b100100 (
+b100100 4
+b100100 `
+b100000 '
+b100000 5
+b100000 Y
+b100000 a
+1!
+#900
+0!
+#950
+b101000 (
+b101000 4
+b101000 `
+b100100 '
+b100100 5
+b100100 Y
+b100100 a
+1!
+#1000
+0!
+#1050
+b101100 (
+b101100 4
+b101100 `
+b101000 '
+b101000 5
+b101000 Y
+b101000 a
+1!
+#1100
+0!

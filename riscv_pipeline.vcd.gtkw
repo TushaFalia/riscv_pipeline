@@ -1,0 +1,92 @@
+[*]
+[*] GTKWave Analyzer v3.3.108 (w)1999-2020 BSI
+[*] Wed Jul 17 15:47:54 2024
+[*]
+[dumpfile] "I:\riscv_pipeline\riscv_pipeline.vcd"
+[dumpfile_mtime] "Wed Jul 17 14:53:55 2024"
+[dumpfile_size] 21248
+[savefile] "I:\riscv_pipeline\riscv_pipeline.vcd.gtkw"
+[timestart] 0
+[size] 2560 1317
+[pos] -217 -214
+*-6.954268 738 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] riscv_pipeline_tb.
+[treeopen] riscv_pipeline_tb.dut.
+[sst_width] 318
+[signals_width] 414
+[sst_expanded] 1
+[sst_vpaned_height] 403
+@800200
+-Input
+@28
+riscv_pipeline_tb.clk
+riscv_pipeline_tb.rst
+@1000200
+-Input
+@800200
+-FETCH_CYCLE
+@28
+riscv_pipeline_tb.dut.pcsrc_e
+@22
+riscv_pipeline_tb.dut.pctarget_e[31:0]
+riscv_pipeline_tb.dut.instr_d[31:0]
+riscv_pipeline_tb.dut.pc_d[31:0]
+riscv_pipeline_tb.dut.pcplus4_d[31:0]
+@1000200
+-FETCH_CYCLE
+@800200
+-DECODE_CYCLE
+@22
+riscv_pipeline_tb.dut.pc_e[31:0]
+riscv_pipeline_tb.dut.decode_cycle.pcplus4_e[31:0]
+riscv_pipeline_tb.dut.decode_cycle.rd_e[4:0]
+@28
+riscv_pipeline_tb.dut.alucontrol_e[2:0]
+riscv_pipeline_tb.dut.alusrc_e
+riscv_pipeline_tb.dut.branch_e
+riscv_pipeline_tb.dut.memwrite_e
+riscv_pipeline_tb.dut.decode_cycle.regwrite_e
+riscv_pipeline_tb.dut.resultsrc_e
+@22
+riscv_pipeline_tb.dut.read_data1_e[31:0]
+riscv_pipeline_tb.dut.read_data2_e[31:0]
+riscv_pipeline_tb.dut.immediate_extend_e[31:0]
+@1000200
+-DECODE_CYCLE
+@800200
+-EXECUTE_CYCLE
+@22
+riscv_pipeline_tb.dut.pcplus4_m[31:0]
+riscv_pipeline_tb.dut.rd_m[4:0]
+@28
+riscv_pipeline_tb.dut.memwrite_m
+riscv_pipeline_tb.dut.regwrite_m
+riscv_pipeline_tb.dut.resultsrc_m
+@23
+riscv_pipeline_tb.dut.alu_result_m[31:0]
+@22
+riscv_pipeline_tb.dut.writedata_m[31:0]
+@1000200
+-EXECUTE_CYCLE
+@800200
+-MEMORY_CYCLE
+@22
+riscv_pipeline_tb.dut.memory_cycle.pcplus4_w[31:0]
+@28
+riscv_pipeline_tb.dut.resultsrc_w
+@22
+riscv_pipeline_tb.dut.memory_cycle.alu_result_w[31:0]
+riscv_pipeline_tb.dut.memory_cycle.read_data_w[31:0]
+@1000200
+-MEMORY_CYCLE
+@800200
+-REG_FEEDBACK
+@28
+riscv_pipeline_tb.dut.regwrite_w
+@22
+riscv_pipeline_tb.dut.rd_w[4:0]
+riscv_pipeline_tb.dut.result_w[31:0]
+@1000200
+-REG_FEEDBACK
+[pattern_trace] 1
+[pattern_trace] 0

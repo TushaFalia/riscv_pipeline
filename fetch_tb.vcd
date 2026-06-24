@@ -1,0 +1,235 @@
+$date
+	Sun Jul 07 21:15:32 2024
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module fetch_tb $end
+$var wire 32 ! pcplus4_d [31:0] $end
+$var wire 32 " pc_d [31:0] $end
+$var wire 32 # instr_d [31:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % pcsrc_e $end
+$var reg 32 & pctarget_e [31:0] $end
+$var reg 1 ' rst $end
+$scope module dut $end
+$var wire 1 $ clk $end
+$var wire 1 % pcsrc_e $end
+$var wire 32 ( pctarget_e [31:0] $end
+$var wire 1 ' rst $end
+$var wire 32 ) pcplus4_f [31:0] $end
+$var wire 32 * pcplus4_d [31:0] $end
+$var wire 32 + pc_f [31:0] $end
+$var wire 32 , pc_d [31:0] $end
+$var wire 32 - pc_1f [31:0] $end
+$var wire 32 . instr_f [31:0] $end
+$var wire 32 / instr_d [31:0] $end
+$var reg 32 0 instr_f_reg [31:0] $end
+$var reg 32 1 pc_4f_reg [31:0] $end
+$var reg 32 2 pc_f_reg [31:0] $end
+$scope module adder1 $end
+$var wire 32 3 in2 [31:0] $end
+$var wire 32 4 pcplus4 [31:0] $end
+$var wire 32 5 in1 [31:0] $end
+$upscope $end
+$scope module instruction_memory $end
+$var wire 1 ' rst $end
+$var wire 32 6 readdata [31:0] $end
+$var wire 32 7 address [31:0] $end
+$upscope $end
+$scope module mux $end
+$var wire 32 8 in1 [31:0] $end
+$var wire 32 9 in2 [31:0] $end
+$var wire 1 % sel $end
+$var wire 32 : out [31:0] $end
+$upscope $end
+$scope module program_counter $end
+$var wire 1 $ clk $end
+$var wire 32 ; pc_nxt [31:0] $end
+$var wire 1 ' rst $end
+$var reg 32 < pc [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+bx <
+bx ;
+bx :
+bx 9
+bx 8
+bx 7
+b0 6
+bx 5
+bx 4
+b100 3
+b0 2
+b0 1
+b0 0
+b0 /
+b0 .
+bx -
+b0 ,
+bx +
+b0 *
+bx )
+bx (
+0'
+bx &
+x%
+0$
+b0 #
+b0 "
+b0 !
+$end
+#50
+b100 )
+b100 4
+b100 8
+b0 -
+b0 5
+b0 7
+b0 <
+1$
+#100
+0$
+#150
+1$
+#200
+b11001001010010000100011 .
+b11001001010010000100011 6
+b100 +
+b100 :
+b100 ;
+b0 &
+b0 (
+b0 9
+0%
+1'
+0$
+#250
+b101101100010010000100011 .
+b101101100010010000100011 6
+b1000 +
+b1000 :
+b1000 ;
+b100 !
+b100 *
+b11001001010010000100011 #
+b11001001010010000100011 /
+b1000 )
+b1000 4
+b1000 8
+b100 -
+b100 5
+b100 7
+b100 <
+b100 1
+b11001001010010000100011 0
+1$
+#300
+0$
+#350
+b11111111110001001010001100000011 .
+b11111111110001001010001100000011 6
+b1100 +
+b1100 :
+b1100 ;
+b1000 !
+b1000 *
+b100 "
+b100 ,
+b101101100010010000100011 #
+b101101100010010000100011 /
+b1100 )
+b1100 4
+b1100 8
+b1000 -
+b1000 5
+b1000 7
+b1000 <
+b1000 1
+b100 2
+b101101100010010000100011 0
+1$
+#400
+0$
+#450
+b11100101110001000110011 .
+b11100101110001000110011 6
+b10000 +
+b10000 :
+b10000 ;
+b1100 !
+b1100 *
+b1000 "
+b1000 ,
+b11111111110001001010001100000011 #
+b11111111110001001010001100000011 /
+b10000 )
+b10000 4
+b10000 8
+b1100 -
+b1100 5
+b1100 7
+b1100 <
+b1100 1
+b1000 2
+b11111111110001001010001100000011 0
+1$
+#500
+0$
+#550
+b100000101111001000110011 .
+b100000101111001000110011 6
+b10100 +
+b10100 :
+b10100 ;
+b10000 !
+b10000 *
+b1100 "
+b1100 ,
+b11100101110001000110011 #
+b11100101110001000110011 /
+b10100 )
+b10100 4
+b10100 8
+b10000 -
+b10000 5
+b10000 7
+b10000 <
+b10000 1
+b1100 2
+b11100101110001000110011 0
+1$
+#600
+0$
+#650
+bx .
+bx 6
+b11000 +
+b11000 :
+b11000 ;
+b10100 !
+b10100 *
+b10000 "
+b10000 ,
+b100000101111001000110011 #
+b100000101111001000110011 /
+b11000 )
+b11000 4
+b11000 8
+b10100 -
+b10100 5
+b10100 7
+b10100 <
+b10100 1
+b10000 2
+b100000101111001000110011 0
+1$
+#700
+0$

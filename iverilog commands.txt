@@ -1,0 +1,58 @@
+Verilog
+
+1. Basic Compilation & Execution
+Compile: iverilog -o output_file source_file.v
+Compiles source_file.v into a simulation executable named output_file 
+
+.
+Run Simulation: vvp output_file
+Executes the compiled simulation file 
+
+.
+View Waveforms: gtkwave dump_file.vcd
+Opens GTKWave to view signal transitions recorded in a .vcd file
+
+
+SYstem Verilog
+
+1. Compilation Command
+The iverilog command compiles your source files. For SystemVerilog, you must include the -g2012 flag (or -g2005-sv) to enable support for modern SystemVerilog features 
+
+.
+bash
+iverilog -g2012 -o simulation.vvp top_module.sv testbench.sv
+-g2012: Specifies the IEEE 1800-2012 SystemVerilog standard 
+
+.
+-o <filename>: Specifies the name of the output executable file (conventionally uses the .vvp extension) 
+
+Source Files: List all .sv files required for your design 
+
+.
+2. Execution Command
+Run the compiled executable using the vvp (Verilog Virtual Processor) command to start the simulation 
+
+.
+bash
+vvp simulation.vvp
+This command executes the functional verification, processes time-based events (delays, clock edges), and handles system tasks like $display 
+
+.
+3. Waveform Viewing (Optional)
+If your testbench includes $dumpfile and $dumpvars commands, the simulation will generate a .vcd (Value Change Dump) file 
+
+. You can view these results using GTKWave 
+
+.
+bash
+gtkwave dump_file.vcd
+
+
+VIVADO COMMANDS:
+
+xvlog -sv filename.sv
+xelab -top <top_module_name> -s/-snapshot simulation/snapshot_name
+xsim <snapshot_name> -runall
+
+
+
